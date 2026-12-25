@@ -72,12 +72,16 @@ a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
 <script>
 // EDIT HERE: your channel link, then each video's title and YouTube ID (the part after "v=")
 const CHANNEL = "https://www.youtube.com/results?search_query=Chamla+Creative";
+
 const VIDEOS = [
-  {title:"Your first video title", id:""},
-  {title:"Your second video title", id:""},
-  {title:"Your third video title", id:""},
-  {title:"Your fourth video title", id:""}
+  {title:"Latest Editing Tutorial", id:"7h_lxSEE6vQ"},
+  {title:"Alight Motion Tutorial", id:"j_K7dFaY1PI"},
+  {title:"Video Editing Tutorial", id:"ZoTmCf2K_Dw"},
+  {title:"Mobile Editing Tutorial", id:"vxZHOK-D4cI"},
+  {title:"Creative Editing Tutorial", id:"sM66yAxfHUs"},
+  {title:"New Editing Tutorial", id:"NLq7rCto-DE"},
 ];
+  
 document.querySelectorAll(".sub").forEach(a => a.href = CHANNEL);
 VIDEOS.forEach((v, i) => {
   const a = document.createElement("a");
