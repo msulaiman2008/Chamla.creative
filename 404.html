@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Page not found | Chamla Creative</title></head>
+<body style="font-family:system-ui,sans-serif;background:#2b2d31;color:#fff;text-align:center;padding:80px 20px">
+<h1>Page not found</h1><p>This link does not exist.</p>
+<p><a id="home" href="./" style="color:#ffc800">Go to the home page</a></p>
+<script>
+// On github.io project sites the first path part is the repository name
+const p = location.pathname.split("/")[1];
+document.getElementById("home").href = location.hostname.endsWith("github.io") && p ? "/" + p + "/" : "/";
+</script>
+</body></html>
